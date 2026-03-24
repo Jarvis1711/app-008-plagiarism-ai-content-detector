@@ -1,0 +1,14 @@
+GET / response (example):
+{
+  "app_name": "Plagiarism & AI-Content Detector",
+  "app_number": 8,
+  "summary": "Scans text to determine the likelihood of being GPT-generated.",
+  "status": "running"
+}
+
+POST /poc response (example):
+{
+  "message": "Proof-of-concept endpoint reached",
+  "app_name": "Plagiarism & AI-Content Detector",
+  "received": {"hello": "world"}
+}
